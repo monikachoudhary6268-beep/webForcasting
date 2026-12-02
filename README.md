@@ -1,2 +1,2 @@
 # webForcasting
-this is my web forecasting website
+this is my web forecasting website.
